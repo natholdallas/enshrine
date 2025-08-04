@@ -1,0 +1,31 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "format": "prettier --write app/"
+  },
+  "dependencies": {
+    "@nuxtjs/color-mode": "^3.5.1",
+    "alova": "^3.0.17",
+    "lodash": "^4.17.21",
+    "nuxt": "^3.13.2",
+    "vue": "latest",
+    "vue-router": "latest",
+    "vuetify-nuxt-module": "^0.18.3"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.9",
+    "@unocss/nuxt": "^0.62.4",
+    "nuxt-particles": "^0.3.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.6.2",
+    "unocss": "^0.62.4"
+  },
+  "packageManager": "pnpm@9.11.0+sha512.0a203ffaed5a3f63242cd064c8fb5892366c103e328079318f78062f24ea8c9d50bc6a47aa3567cabefd824d170e78fa2745ed1f16b132e16436146b7688f19b"
+}
